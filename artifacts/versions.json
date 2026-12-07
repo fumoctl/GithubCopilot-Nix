@@ -11,12 +11,12 @@
   },
   "GitHub Copilot CLI": {
     "x86_64-linux": {
-      "url": "https://github.com/github/copilot-cli/releases/download/v1.0.121/copilot-linux-x64.tar.gz",
-      "hash": "0rzjl0a92rwz98vrjn8qrzjm4z4mvk7671qzr8f6lhym3ga6k8i7"
+      "url": "https://github.com/github/copilot-cli/releases/download/v1.0.122/copilot-linux-x64.tar.gz",
+      "hash": "1rkxyk8hy1zj120zbjxv1rw8bjx8nn5wdxyd1fghrnigfik55v69"
     },
     "aarch64-linux": {
-      "url": "https://github.com/github/copilot-cli/releases/download/v1.0.121/copilot-linux-arm64.tar.gz",
-      "hash": "10ykqwlqkaqyjb4ymw97vz9gbya8dhna76mx4baa4qvhabklsr16"
+      "url": "https://github.com/github/copilot-cli/releases/download/v1.0.122/copilot-linux-arm64.tar.gz",
+      "hash": "1f2xqjvldaqj9l06jkam8vz4lsv5q7i2almzljrcq6jw25n07kb4"
     }
   }
 }
