@@ -1,12 +1,12 @@
 {
   "GitHub Copilot Desktop": {
     "x86_64-linux": {
-      "url": "https://github.com/github/app/releases/download/v1.6.2/GitHub-Copilot-linux-x64.AppImage",
-      "hash": "12ns0ckym3aj1f0iqp5d0095jz57rvjkvfaxhspv4njn0375mbyj"
+      "url": "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-linux-x64.AppImage",
+      "hash": "059iibvv61b0h81w3p15dq6yymjmjgdkbzbk7shms3nyah5n348p"
     },
     "aarch64-linux": {
-      "url": "https://github.com/github/app/releases/download/v1.6.2/GitHub-Copilot-linux-arm64.AppImage",
-      "hash": "04a80fy9n83993vl18kj4903gfr4yrxvsvg4jga0vv6pj5wi8rpi"
+      "url": "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-linux-arm64.AppImage",
+      "hash": "1wnnzamf2jkc1wy0prs204mvpcdb7cniz6wanlhsaa344k7j1iw8"
     }
   },
   "GitHub Copilot CLI": {
