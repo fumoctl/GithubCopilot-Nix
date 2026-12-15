@@ -1,22 +1,22 @@
 {
   "GitHub Copilot Desktop": {
     "x86_64-linux": {
-      "url": "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-linux-x64.AppImage",
-      "hash": "059iibvv61b0h81w3p15dq6yymjmjgdkbzbk7shms3nyah5n348p"
+      "url": "https://github.com/github/app/releases/download/v1.8.0/GitHub-Copilot-linux-x64.AppImage",
+      "hash": "087ackpa1f60xg70j3ssbfl6riz5v0gd6kn841jbvjj8407gr6bh"
     },
     "aarch64-linux": {
-      "url": "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-linux-arm64.AppImage",
-      "hash": "1wnnzamf2jkc1wy0prs204mvpcdb7cniz6wanlhsaa344k7j1iw8"
+      "url": "https://github.com/github/app/releases/download/v1.8.0/GitHub-Copilot-linux-arm64.AppImage",
+      "hash": "15s2j5c52h5jvgmihp3b786n80j0cad1p8yfh3sik9gvvr2pr5k0"
     }
   },
   "GitHub Copilot CLI": {
     "x86_64-linux": {
-      "url": "https://github.com/github/copilot-cli/releases/download/v1.0.125/copilot-linux-x64.tar.gz",
-      "hash": "1ra04wzpsfg6zixlxflnajm04gwaaacwsj9s073s8gbqknybzqs6"
+      "url": "https://github.com/github/copilot-cli/releases/download/v1.0.126/copilot-linux-x64.tar.gz",
+      "hash": "16pacqfvz100gnvrq1v7sp4n4fzqz2l7jw15lfvdxk7rbsz37kfc"
     },
     "aarch64-linux": {
-      "url": "https://github.com/github/copilot-cli/releases/download/v1.0.125/copilot-linux-arm64.tar.gz",
-      "hash": "10ap7311p43wn1y0iwpx3rwnl5gw2b90nwc3jsj6hk5yrqpxjpcd"
+      "url": "https://github.com/github/copilot-cli/releases/download/v1.0.126/copilot-linux-arm64.tar.gz",
+      "hash": "1rv75kj6crizary67axks97kpq4yxza2hqbcvm3ygj6fjk1q86xc"
     }
   }
 }
